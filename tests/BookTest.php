@@ -12,7 +12,7 @@ class BookTest extends TestCase
                 [
                     'title' => 'Harry Potter',
                     'author_name' => ['J. K. Rowling'],
-                    'first_publish_year' => 1997
+                    'first_publish_year' => 1998
                 ]
             ]
         ];
