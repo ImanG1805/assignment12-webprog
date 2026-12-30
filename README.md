@@ -1,6 +1,7 @@
 # Book Finder
 
 IT 2001 - Web Programming - Lab 13
+![CI](https://github.com/ImanG1805/assignment12-webprog/actions/workflows/ci.yml/badge.svg)
 
 ## About
 
